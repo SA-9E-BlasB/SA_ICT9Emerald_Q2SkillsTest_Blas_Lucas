@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>OBMC Student Enrollment Form</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+<style>
+body {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    padding: 0;
+    background: url('https://images.squarespace-cdn.com/content/v1/664c7ae50eea9c731b37e817/676bd718-88f6-489b-957e-b5633d7e52d1/DSC06837.jpg') no-repeat center center fixed;
+    background-size: cover;
+    color: #fff;
+}
+header {
+    background: rgba(0, 68, 204, 0.85);
+    color: white;
+    padding: 15px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+}
+header .logo {
+    height: 50px;
+    width: 50px;
+    border-radius: 50%;
+    margin-right: 15px;
+}
+header .header-left {
+    display: flex;
+    align-items: center;
+}
+header input[type="search"] {
+    padding: 6px 10px;
+    border-radius: 6px;
+    border: none;
+    background: #e6f0ff;
+    color: #0044cc;
+    font-weight: 500;
+}
+header button {
+    padding: 6px 12px;
+    background: #002a99;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: background 0.3s ease;
+}
+header button:hover {
+    background: #001f7a;
+}
+.container {
+    max-width: 800px;
+    margin: 40px auto;
+    background: rgba(255, 255, 255, 0.95);
+    padding: 30px;
+    border-radius: 12px;
+    color: #333;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+h1 {
+    text-align: center;
+    font-size: 2.2em;
+    margin-bottom: 10px;
+    color: #0044cc;
+}
+h2 {
+    text-align: center;
+    font-size: 1.5em;
+    margin-top: 30px;
+    color: #0044cc;
+}
+form {
+    display: flex;
+    flex-direction: column;
+}
+label {
+    margin-top: 12px;
+    font-weight: 500;
+}
+input, select {
+    padding: 10px;
+    margin-top: 5px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    font-size: 1em;
+    outline: none;
+}
+input:focus, select:focus {
+    border-color: #0044cc;
+    box-shadow: 0 0 5px rgba(0, 68, 204, 0.5);
+}
+.row {
+    display: flex;
+    gap: 15px;
+    margin-top: 10px;
+}
+.row > div {
+    flex: 1;
+}
+.checkbox-group {
+    margin-top: 15px;
+}
+.checkbox-group input {
+    margin-right: 8px;
+}
+button {
+    margin-top: 25px;
+    padding: 12px;
+    background: #0044cc;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 1.1em;
+    font-weight: 600;
+    transition: background 0.3s ease;
+}
+button:hover {
+    background: #002a99;
+}
+footer {
+    text-align: center;
+    margin-top: 30px;
+    padding: 15px;
+    background: rgba(34, 34, 34, 0.85);
+    color: white;
+    font-weight: 500;
+}
+@media (max-width: 768px) {
+    .row {
+        flex-direction: column;
+    }
+}
+</style>
+</head>
+<body>
+
+<header>
+    <div class="header-left">
+        <img src="https://images.squarespace-cdn.com/content/v1/664c7ae50eea9c731b37e817/8b5611eb-ff3a-407f-9adc-e116a23373fc/OBMC+LOGO+2024-04.png" class="logo" alt="OBMC Logo">
+        Enroll Now
+    </div>
+    <div>
+        <input type="search" placeholder="Search">
+        <button>Search</button>
+    </div>
+</header>
+
+<div class="container">
+    <h1>OBMC Student Enrollment Form</h1>
+    <p style="text-align:center; margin-bottom:30px;">Fill out the form below to enroll for the upcoming school year.</p>
+
+    <form>
+        <h2>Student Information</h2>
+        <div class="row">
+            <div>
+                <label>First Name</label>
+                <input type="text" name="firstName">
+            </div>
+            <div>
+                <label>Last Name</label>
+                <input type="text" name="lastName">
+            </div>
+        </div>
+
+        <div class="row">
+            <div>
+                <label>Birth Date</label>
+                <input type="date" name="birthDate">
+            </div>
+            <div>
+                <label>Gender</label>
+                <select name="gender">
+                    <option value="">Select...</option>
+                    <option>Male</option>
+                    <option>Female</option>
+                    <option>Other</option>
+                </select>
+            </div>
+            <div>
+                <label>Grade Level</label>
+                <select name="gradeLevel">
+                    <option value="">Select...</option>
+                    <option>Grade 7</option>
+                    <option>Grade 8</option>
+                    <option>Grade 9</option>
+                </select>
+            </div>
+        </div>
+
+        <h2>Contact Details</h2>
+        <label>Email Address</label>
+        <input type="email" name="email">
+
+        <label>Contact Number</label>
+        <input type="text" name="contactNumber">
+
+        <h2>Other Information</h2>
+        <div class="checkbox-group">
+            <label><input type="radio" name="mode" value="online"> Online</label><br>
+            <label><input type="radio" name="mode" value="face-to-face"> Face-to-Face</label><br>
+            <label><input type="checkbox" name="confirm"> I confirm that the information provided is true and complete.</label>
+        </div>
+
+        <button type="submit">Submit Enrollment</button>
+    </form>
+</div>
+
+<footer>
+    © 2025 Student Enrollment System | Lucas Blas 9-Emerald
+</footer>
+
+</body>
+</html>
